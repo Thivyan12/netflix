@@ -1,0 +1,45 @@
+.watchlater-page {
+  max-width: 1180px;
+  margin: 50px auto;
+}
+
+.watchlater-title {
+  color: white;
+  margin-bottom: 40px;
+  font-family: "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  font-weight: 700;
+}
+
+.watchlater-empty {
+  min-height: 55vh;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.watchlater-empty p {
+  color: #8f8f8f;
+  font-size: 18px;
+}
+
+.browse-btn {
+  margin-top: 28px;
+
+  background: #ff0000;
+
+  color: white;
+
+  padding: 12px 24px;
+
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.browse-btn:hover {
+  background: #dd0000;
+}

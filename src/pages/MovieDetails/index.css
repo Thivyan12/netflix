@@ -1,0 +1,165 @@
+.movie-details-page {
+  min-height: 100vh;
+  background: #000;
+}
+
+.details-hero {
+  min-height: 100vh;
+
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+}
+
+.details-overlay {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,.60) 0%,
+      rgba(0,0,0,.65) 30%,
+      rgba(0,0,0,.85) 60%,
+      #000 100%
+    );
+
+  display: flex;
+  align-items: center;
+}
+
+.details-container {
+  width: 1180px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  gap: 45px;
+}
+
+.details-poster {
+  width: 240px;
+  height: 340px;
+
+  object-fit: cover;
+
+  border-radius: 10px;
+
+  box-shadow: 0 18px 40px rgba(0,0,0,.55);
+}
+
+.details-content {
+  flex: 1;
+}
+
+.details-title {
+  margin: 0;
+
+  color: white;
+
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.details-meta {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  margin-top: 15px;
+
+  color: #d4d4d4;
+
+  font-size: 14px;
+}
+
+.genre-tag {
+  padding: 7px 14px;
+
+  border-radius: 5px;
+
+  background: #ff0000;
+
+  color: white;
+
+  font-weight: 700;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  color: #ffd54a;
+
+  font-weight: 700;
+}
+
+.details-overview {
+  max-width: 650px;
+
+  margin-top: 25px;
+
+  color: #d2d2d2;
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.details-actions {
+  display: flex;
+  gap: 16px;
+
+  margin-top: 35px;
+}
+
+.watchlater-btn {
+  height: 38px;
+  padding: 0 20px;
+
+  border: none;
+  border-radius: 4px;
+
+  background: #ff0000;
+  color: #fff;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.watchlater-btn:hover {
+  background: #e60000;
+}
+
+.watchlater-btn.added {
+  background: #16a34a;
+}
+
+.watchlater-btn.added:hover {
+  background: #15803d;
+}
+
+.back-btn {
+  height: 38px;
+
+  padding: 0 20px;
+
+  border: 1px solid #454545;
+  border-radius: 4px;
+
+  background: transparent;
+
+  color: white;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,.08);
+}

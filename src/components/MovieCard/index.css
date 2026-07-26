@@ -1,0 +1,162 @@
+.movie-grid-section {
+  max-width: 1180px;
+  margin: 50px auto;
+}
+
+.movie-grid {
+  display: grid;
+
+  grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+
+  gap: 22px;
+}
+
+.movie-card {
+  display: block;
+
+  text-decoration: none;
+
+  color: inherit;
+}
+
+.movie-poster-container {
+  position: relative;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+}
+
+.movie-poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+
+  object-fit: cover;
+
+  display: block;
+
+  transition: transform .35s;
+}
+
+.movie-card:hover .movie-poster {
+  transform: scale(1.05);
+}
+
+.rating-badge {
+  position: absolute;
+
+  top: 12px;
+  right: 12px;
+
+  display: flex;
+  align-items: center;
+  gap: 5px;
+
+  padding: 6px 10px;
+
+  border-radius: 999px;
+
+  background: rgba(37,37,37,.95);
+
+  color: #ffd54a;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  z-index: 5;
+}
+
+.movie-hover-overlay {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(0,0,0,.35);
+
+  opacity: 0;
+
+  transition: .3s;
+
+  z-index: 6;
+}
+
+.movie-card:hover .movie-hover-overlay {
+  opacity: 1;
+}
+
+.play-button {
+  width: 64px;
+  height: 64px;
+
+  border-radius: 50%;
+
+  background: #ff0000;
+
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 24px;
+
+  transform: scale(.8);
+
+  transition: .3s;
+}
+
+.movie-card:hover .play-button {
+  transform: scale(1);
+}
+
+.movie-info {
+  position: absolute;
+
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  padding: 18px 14px 14px;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.95) 0%,
+    rgba(0, 0, 0, 0.82) 45%,
+    rgba(0, 0, 0, 0.15) 100%
+  );
+
+  z-index: 4;
+}
+
+.movie-info h3 {
+  margin: 0;
+
+  color: #fff;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  line-height: 1.2;
+}
+
+.movie-info p {
+  margin-top: 6px;
+
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.empty-state {
+  text-align: center;
+
+  color: #b7b7b7;
+
+  font-size: 22px;
+
+  padding: 80px 0;
+}

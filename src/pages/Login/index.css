@@ -1,0 +1,151 @@
+.login-page {
+  display: flex;
+  height: 100vh;
+  flex: 1;
+  background-color: #000;
+}
+
+.branding-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding-left: 60px;
+  background: radial-gradient(
+      circle at 30% 30%,
+      rgba(140, 8, 8, 0.9),
+      rgba(70, 0, 0, 0.55) 45%,
+      rgba(0, 0, 0, 0) 78%
+    ),
+    #111;
+}
+
+.branding-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 430px;
+}
+
+.logo {
+  margin: 0;
+  color: #ff0000;
+  font-size: 54px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  margin-top: 16px;
+  color: #eeeeee;
+  font-size: 18px;
+  line-height: 1.7;
+  width: 80%;
+  font-family: "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+
+
+.login-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #000;
+}
+
+.login-card {
+  width: 380px;
+  padding: 30px 30px;
+  background-color: #1d1d1d;
+  border: 1px solid #2b2b2b;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.login-title {
+  margin: 0 0 28px;
+  color: #fff;
+  font-size: 22px;
+  font-family: "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+  font-weight: 700; /* Semi-bold */
+}
+
+
+.error-banner {
+  margin-bottom: 22px;
+  padding: 14px;
+  border-radius: 4px;
+  background: #fde9e9;
+  color: #d80027;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.input-label {
+  margin-bottom: 8px;
+  color: #8c8c8c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-align: left;
+}
+
+.input-field {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  background: #121212;
+  border: 1px solid #363636;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.input-field::placeholder {
+  color: #6f6f6f;
+}
+
+.input-field:focus {
+  border-color: #ff0000;
+}
+
+.input-field:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-button {
+  width: 100%;
+  height: 44px;
+  padding-bottom: 2px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 4px;
+  background: #ff0a0a;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  font-family: "Segoe UI", Roboto, -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+}
+
+.login-button:hover:not(:disabled) {
+  background: #e60000;
+}
+
+.login-button:disabled {
+  background: #8b0000;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
