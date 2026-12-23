@@ -37,7 +37,16 @@ The application uses React Context API for centralized state management and Loca
 
 ## 2. Live Demo & Screenshots
 
-**Live Demo:** https://netflix-tz9u-6f95t61sc-ksthivi.vercel.app/login
+**Deployment Platform:** Vercel
+
+**Live Application:** https://netflix-tz9u-6f95t61sc-ksthivi.vercel.app/login
+
+### Demo Login Credentials
+
+| Field | Credentials |
+|---|---|
+| Email | `admin@example.com` |
+| Password | `admin1234` |
 
 ### Application Screenshots
 
@@ -107,6 +116,11 @@ Add your actual application screenshots in the following section.
 ![ESLint](https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### Deployment & Hosting
+
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
 
 ## 5. System Architecture
 
