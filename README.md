@@ -37,7 +37,7 @@ The application uses React Context API for centralized state management and Loca
 
 ## 2. Live Demo & Screenshots
 
-**Live Demo:** Coming Soon
+**Live Demo:** https://netflix-tz9u-6f95t61sc-ksthivi.vercel.app/login
 
 ### Application Screenshots
 
